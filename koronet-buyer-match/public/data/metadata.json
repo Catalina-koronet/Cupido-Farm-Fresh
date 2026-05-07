@@ -1,0 +1,6 @@
+{
+  "last_updated": "2026-05-07T10:00:00.000Z",
+  "row_count": 12,
+  "buyer_count": 4,
+  "note": "This is seed data. Run 'npm run fetch-data' or trigger the GitHub Action to populate with real Snowflake data (497 buyers, ~12K rows)."
+}
